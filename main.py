@@ -902,7 +902,7 @@ def hitend(x,y):
 def hiteasy(x,y):
     global gamerunning
     print("Easy mode clicked!")
-    welcomebg.bgcolor("linen")
+    welcomebg.bgcolor("#3e2012")
     # easy()
     cakebg.clear()
     cakebg.hideturtle()
@@ -934,7 +934,7 @@ def hiteasy(x,y):
 
 def hitmedium(x,y):
     global gamerunning
-    welcomebg.bgcolor("linen")
+    welcomebg.bgcolor("#3e2012")
     # medium()
     cakebg.clear()
     cakebg.hideturtle()
@@ -1005,7 +1005,7 @@ def easygameinstructions():
     add_text.speed(0)
     add_text.hideturtle()
     add_text.penup()
-    add_text.color("lightsalmon4")
+    add_text.color("#6b3a1e")
     add_text.speed(10)
     add_text.goto(145,45)
     add_text.write("Welcome to Bake-A-Cake!\n" 
@@ -1027,7 +1027,7 @@ def easygameinstructions():
     def hitin_start(x,y):
         global forestbg, readybutton, cakegoal
         print("in_startbutton clicked")
-        welcomebg.bgcolor("linen")
+        welcomebg.bgcolor("#3e2012")
         in_startbutton.clear()
         in_startbutton.hideturtle()
         add_text.clear()
@@ -1078,7 +1078,7 @@ def mediumgameinstructions():
     add_text.speed(0)
     add_text.hideturtle()
     add_text.penup()
-    add_text.color("lightsalmon4")
+    add_text.color("#6b3a1e")
     add_text.speed(10)
     add_text.goto(145,45)
     add_text.write("Welcome to Bake-A-Cake!\n" 
@@ -1100,7 +1100,7 @@ def mediumgameinstructions():
     def hitin_start(x,y):
         global forestbg, readybutton, cakegoal
         print("in_startbutton clicked")
-        welcomebg.bgcolor("linen")
+        welcomebg.bgcolor("#3e2012")
         in_startbutton.clear()
         in_startbutton.hideturtle()
         add_text.clear()
@@ -1151,7 +1151,7 @@ def hardgameinstructions():
     add_text.speed(0)
     add_text.hideturtle()
     add_text.penup()
-    add_text.color("lightsalmon4")
+    add_text.color("#6b3a1e")
     add_text.speed(10)
     add_text.goto(145,45)
     add_text.write("Welcome to Bake-A-Cake!\n" 
@@ -1173,7 +1173,7 @@ def hardgameinstructions():
     def hitin_start(x,y):
         global forestbg, readybutton, cakegoal
         print("in_startbutton clicked")
-        welcomebg.bgcolor("linen")
+        welcomebg.bgcolor("#3e2012")
         in_startbutton.clear()
         in_startbutton.hideturtle()
         add_text.clear()
@@ -3484,10 +3484,10 @@ def easy_success_screen():
     add_text = turtle.Turtle()
     add_text.hideturtle()
     add_text.penup()
-    add_text.color('white')
+    add_text.color('#ffecbe')
     add_text.speed(10)
     add_text.goto(0,150)
-    add_text.write("Congratulations! You won!", align= 'center',font=("Times New Roman", 40, "bold"))
+    add_text.write("Congratulations! You won!", align= 'center',font=("Courier", 36, "bold"))
 
     # restart = turtle.Turtle()
     # restart.hideturtle()
@@ -3530,10 +3530,10 @@ def medium_success_screen():
     add_text = turtle.Turtle()
     add_text.hideturtle()
     add_text.penup()
-    add_text.color('white')
+    add_text.color('#ffecbe')
     add_text.speed(10)
     add_text.goto(0,150)
-    add_text.write("Congratulations! You won!", align= 'center',font=("Times New Roman", 40, "bold"))
+    add_text.write("Congratulations! You won!", align= 'center',font=("Courier", 36, "bold"))
 
     randommedium()
     # restart = turtle.Turtle()
@@ -3575,10 +3575,10 @@ def hard_success_screen():
     # add_text = turtle.Turtle()
     # add_text.hideturtle()
     # add_text.penup()
-    # add_text.color('white')
+    # add_text.color('#ffecbe')
     # add_text.speed(10)
     # add_text.goto(0,150)
-    # add_text.write("Congratulations! You won!", align= 'center',font=("Times New Roman", 40, "bold"))
+    # add_text.write("Congratulations! You won!", align= 'center',font=("Courier", 36, "bold"))
 
     # restart = turtle.Turtle()
     # restart.hideturtle()
@@ -3619,9 +3619,9 @@ def result_screen():
     add_text = turtle.Turtle()
     add_text.hideturtle()
     add_text.penup()
-    add_text.color("white")
+    add_text.color("#ffecbe")
     add_text.goto(0, 150)
-    add_text.write("Level failed! Please try again.", align='center', font=("Times New Roman", 30, "bold"))
+    add_text.write("Level failed! Please try again.", align='center', font=("Courier", 28, "bold"))
 
     
 
