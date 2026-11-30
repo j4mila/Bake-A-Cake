@@ -698,7 +698,7 @@ def hard_hidecake():
 
 # Global variables
 welcomebg = turtle.Screen()
-welcomebg.setup(width=1500,height=500)
+welcomebg.setup(width=1200,height=750)
 welcomebg.title("Bake a Cake")
 welcomebg.bgcolor("black")
 gamerunning = False
