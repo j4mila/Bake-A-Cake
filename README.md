@@ -71,10 +71,10 @@ cd Bake-A-Cake
 ### Run the Game
 
 ```bash
-python main.py
+python3 main.py
 ```
 
-*(Replace `main.py` with the name of the game file if it differs.)*
+*(On Windows, use `python main.py`.)*
 
 > All `.gif` assets must be in the **same folder** as the Python file. Turtle loads shapes by relative path, so run the game from inside the project directory.
 
